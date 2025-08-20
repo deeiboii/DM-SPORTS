@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports News Hub</title>
+    <!-- Tailwind CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <!-- Animate.css v4 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+<body class="bg-gray-100 font-sans text-gray-800">
+    <header class="bg-red-600 text-white text-center py-6 animate__animated animate__slideInDown">
+        <h1 class="text-4xl font-bold sm:text-5xl">Sports News Hub</h1>
+        <nav class="mt-4">
+            <ul class="flex justify-center space-x-4 sm:space-x-6">
+                <li><a href="#football" class="hover:underline hover:animate__animated hover:animate__pulse">Football</a></li>
+                <li><a href="#basketball" class="hover:underline hover:animate__animated hover:animate__pulse">Basketball</a></li>
+                <li><a href="#tennis" class="hover:underline hover:animate__animated hover:animate__pulse">Tennis</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="breaking-news" class="bg-blue-300 text-black py-2 overflow-hidden">
+        <div class="animate__animated animate__slideInRight animate__slower inline-block whitespace-nowrap">
+          <marquee>
+            <span class="font-semibold">Breaking News:</span>Championship Match Postponed Due to Weather! Stay tuned for updates...
+          </marquee>
+        </div>
+    </section>
+
+    <main class="max-w-3xl mx-auto py-8 px-4 sm:px-6">
+        <section id="latest-news">
+            <h2 class="text-2xl font-semibold mb-6 sm:text-3xl">Latest Sports News</h2>
+            <article class="border-b border-gray-300 py-4 animate__animated animate__fadeInUp" style="--animate-delay: 0.2s;">
+                <h3 class="text-xl font-bold text-red-600 sm:text-2xl">Lionel Messi Leads Team to Victory</h3>
+                <p class="text-sm text-gray-600">August 20, 2025 | Football</p>
+                <p class="mt-2">Messi scored a hat-trick in a thrilling 4-2 win against rivals, securing the top spot in the league.</p>
+                <a href="#" class="text-red-600 font-semibold hover:underline read-more hover:animate__animated hover:animate__pulse">Read More</a>
+            </article>
+            <article class="border-b border-gray-300 py-4 animate__animated animate__fadeInUp" style="--animate-delay: 0.4s;">
+                <h3 class="text-xl font-bold text-red-600 sm:text-2xl">NBA Finals: Game 7 Showdown</h3>
+                <p class="text-sm text-gray-600">August 19, 2025 | Basketball</p>
+                <p class="mt-2">The championship is on the line as the teams battle it out in a nail-biting Game 7.</p>
+                <a href="#" class="text-red-600 font-semibold hover:underline read-more hover:animate__animated hover:animate__pulse">Read More</a>
+            </article>
+            <article class="border-b border-gray-300 py-4 animate__animated animate__fadeInUp" style="--animate-delay: 0.6s;">
+                <h3 class="text-xl font-bold text-red-600 sm:text-2xl">Serena Williams Returns to Tennis</h3>
+                <p class="text-sm text-gray-600">August 18, 2025 | Tennis</p>
+                <p class="mt-2">Serena makes a stunning comeback, winning her first match in the tournament with ease.</p>
+                <a href="#" class="text-red-600 font-semibold hover:underline read-more hover:animate__animated hover:animate__pulse">Read More</a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="bg-gray-200 text-center py-4">
+        <p>&copy; 2025 Sports News Hub. All rights reserved.</p>
+        <p>Follow us on <a href="#" class="text-red-600 hover:underline hover:animate__animated hover:animate__pulse">X</a> | <a href="#" class="text-red-600 hover:underline hover:animate__animated hover:animate__pulse">Email</a></p>
+    </footer>
+
+    <script src="DMSPORTS.js"></script>
+</body>
+</html>
